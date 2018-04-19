@@ -1,6 +1,6 @@
 Manually having to enter a server ip and user name every time you want to connect to a server is rather annoying, so Angelia-cmd allows you to provide this data as startup parameter. The syntax for doing so looks like this:
 
-Instead of just doing `java -jar Angelia-cmd.jar`, you would do: `java -jar Angelia-cmd.jar -parameterName1 parameterValue1`
+Instead of just doing `java -jar Angelia-cmd.jar`, you would do: `java -jar Angelia-cmd.jar -parameterName1 parameterValue1 -parameterName2 parameterValue2`. The order of parameter does not matter
 
 Currently the recognized parameter are:
 
@@ -14,4 +14,15 @@ Currently the recognized parameter are:
 * `ip`: The IP/Domain of the server to connect to. If not provided, this parameter will be asked for from the command line
 
 * `port`: Optionally you can specify the port of the server to connect to. If this parameter is not given, it will default to 25565, the standard minecraft port.
+
+Examples:
+
+Use the vanilla token file to connect to a server:
+
+`java -jar Angelia-cmd.jar -user example@gmail.com -ip mc.civcraft.co -saveFile C:/Users/Max/AppData/Roaming/.minecraft/launcher_profiles.json`
+
+Provide username and password to add an account to the token file, using the default one:
+
+
+`java -jar Angelia-cmd.jar -user example@gmail.com -password squidLover69 -ip mc.civcraft.co
 
