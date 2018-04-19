@@ -27,7 +27,7 @@ Use the vanilla token file to connect to a server:
 Provide username and password to add an account to the token file, using the default one:
 
 
-`java -jar Angelia-cmd.jar -user example@gmail.com -password squidLover69 -ip mc.civcraft.co
+`java -jar Angelia-cmd.jar -user example@gmail.com -password squidLover69 -ip mc.civcraft.co`
 
 ## Automating parameter:
 
