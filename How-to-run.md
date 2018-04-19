@@ -17,4 +17,4 @@ Setup:
 
 * Type the information requested in
 
-* Alternatively to typing in login information manually you can also provide it through startup parameters. If you already have minecraft installed, you can even point Angelia at the auth token file your normal client is using to avoid ever having to enter passwords.
+* Alternatively to typing in login information manually you can also [provide it through startup parameters](https://github.com/Maxopoly/Angelia-cmd/wiki/How-to-use-startup-parameter). If you already have minecraft installed, you can even point Angelia at the auth token file your normal client is using to avoid ever having to enter passwords.
