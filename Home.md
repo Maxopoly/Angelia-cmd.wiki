@@ -7,4 +7,4 @@ This wiki covers how to build and use Angelia-cmd, to connect to minecraft serve
 
 
 
-How to run Angelia-cmd
+[How to run Angelia-cmd](https://github.com/Maxopoly/Angelia-cmd/wiki/How-to-run)
