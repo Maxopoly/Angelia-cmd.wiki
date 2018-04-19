@@ -8,7 +8,7 @@ Setup:
 
 * Ideally put your Angelia-cmd jar into its own folder so its files dont get mixed up with other things
 
-* Open up a command prompt where the jar is located. On MacOS and Linux simply open bash and n
+* Open up a command prompt where the jar is located:
 
   * On Windows: Open the folder in explorer, hold shift, rightclick an empty space and click 'Open command prompt here'
   * On MacOS and Linux: Open a bash shell in the folder or reuse a preexisting one
