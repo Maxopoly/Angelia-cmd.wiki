@@ -25,6 +25,7 @@ or just:
 
 ```
 git clone https://github.com/Maxopoly/Angelia-cmd.git
+cd Angelia-cmd
 bash buildFromScratch.sh
 ```
 
