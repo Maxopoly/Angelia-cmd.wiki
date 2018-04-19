@@ -1,6 +1,6 @@
 Prerequisites:
 
-* Get yourself an Angelia-cmd jar, either by building it yourself or downloading a provided version.
+* Get yourself an Angelia-cmd jar, either by [building it yourself](https://github.com/Maxopoly/Angelia-cmd/wiki/How-to-build-from-source) or downloading a provided version.
 
 * Make sure you have [Java](https://www.java.com) installed, you will need Java 8 or higher.
 
