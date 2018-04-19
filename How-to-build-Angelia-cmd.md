@@ -1,7 +1,7 @@
 Manually:
 
 * Make sure you have [git](https://git-scm.com/) and [Maven](https://maven.apache.org/) installed
-* Clone angelia-core
+* Clone [angelia-core](https://github.com/maxopoly/angelia-core)
 * Build and locally install angelia-core with Maven: `mvn clean package install`
 * Build this repository: `mvn clean package`
 * Retrieve your built jar from Angelia-cmd/target/
