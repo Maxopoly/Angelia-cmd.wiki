@@ -18,6 +18,8 @@ Instead of just doing `java -jar Angelia-cmd.jar`, you would do: `java -jar Ange
 
 * `port`: Optionally you can specify the port of the server to connect to. If this parameter is not given, it will default to 25565, the standard minecraft port.
 
+* `cmd`: Optionally you can specify a command which will be run once a connection has been fully established. This can be useful to automatically start bots on launch
+
 ## Examples:
 
 Use the vanilla token file to connect to a server:
@@ -29,9 +31,14 @@ Provide username and password to add an account to the token file, using the def
 
 `java -jar Angelia-cmd.jar -user example@gmail.com -password squidLover69 -ip mc.civcraft.co`
 
+Connect using the default auth token path and start a plugin
+
+`java -jar Angelia-cmd.jar -user example@gmail.com -ip mc.civcraft.co -cmd "runplugin examplebot -option1 value1"`
+
+
 ## Automating parameter:
 
-It is highly recommended to use short script files for providing startup parameter. Simply save your startup command as a text file with an ending of `.bat` on windows or `.sh` on MacOS/Linux. If you use multiple accounts, consider making a startup script for each of your accounts to easily access each.
+It is highly recommended to use short script files for providing startup parameter. Simply save your startup command as a text file with an ending of `.bat` on windows or `.sh` on MacOS/Linux. If you use multiple accounts, consider making a startup script for each of your accounts to easily access each. On Unix systems you can also use shell aliases for the same purpose.
 
 
 
